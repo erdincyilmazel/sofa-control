@@ -1,0 +1,31 @@
+[project]
+name = "sofa-control"
+version = "0.1.0"
+description = "Control a Sofabaton hub from scripts, AI agents and apps"
+readme = "README.md"
+license = "MIT"
+keywords = ["sofabaton", "universal-remote", "home-theater", "ai-agents", "agent-skills", "apple-tv"]
+authors = [
+    { name = "Erdinç Yilmazel", email = "erdinc@yilmazel.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.9",
+    "sofabaton-x>=0.2.8,<0.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/erdincyilmazel/sofa-control"
+Issues = "https://github.com/erdincyilmazel/sofa-control/issues"
+
+[project.scripts]
+sofa = "sofa_control:main"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

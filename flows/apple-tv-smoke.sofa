@@ -1,0 +1,10 @@
+# Example flow: wake the Apple TV, go home, move around, open the focused app.
+# Run with:  sofa run -f flows/apple-tv-smoke.sofa   (add --dry-run to just resolve)
+start "watch apple tv" --wait
+wait 3s
+gap 400ms
+apple: home
+wait 1s
+down, right x2, select
+wait 3s
+menu
